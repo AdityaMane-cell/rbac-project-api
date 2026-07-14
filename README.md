@@ -57,20 +57,20 @@ docker compose up --build
 
 ## API endpoints
 
-| Method | Endpoint | Access |
-|---|---|---|
-| GET | `/health` | Public |
-| POST | `/api/v1/auth/register` | Public |
-| POST | `/api/v1/auth/login` | Public |
-| GET | `/api/v1/users/me` | Authenticated |
-| POST | `/api/v1/tasks` | Authenticated |
-| GET | `/api/v1/tasks` | Authenticated |
-| GET | `/api/v1/tasks/{id}` | Owner |
-| PUT | `/api/v1/tasks/{id}` | Owner |
-| DELETE | `/api/v1/tasks/{id}` | Owner |
-| GET | `/api/v1/admin/users` | Admin |
-| GET | `/api/v1/admin/tasks` | Admin |
-| DELETE | `/api/v1/admin/tasks/{id}` | Admin |
+| Method | Endpoint                   | Access        |
+| ------ | -------------------------- | ------------- |
+| GET    | `/health`                  | Public        |
+| POST   | `/api/v1/auth/register`    | Public        |
+| POST   | `/api/v1/auth/login`       | Public        |
+| GET    | `/api/v1/users/me`         | Authenticated |
+| POST   | `/api/v1/tasks`            | Authenticated |
+| GET    | `/api/v1/tasks`            | Authenticated |
+| GET    | `/api/v1/tasks/{id}`       | Owner         |
+| PUT    | `/api/v1/tasks/{id}`       | Owner         |
+| DELETE | `/api/v1/tasks/{id}`       | Owner         |
+| GET    | `/api/v1/admin/users`      | Admin         |
+| GET    | `/api/v1/admin/tasks`      | Admin         |
+| DELETE | `/api/v1/admin/tasks/{id}` | Admin         |
 
 ## Swagger login note
 
@@ -97,3 +97,13 @@ The API is organized by routers, schemas, models, dependencies, and services so 
 - Admin endpoints require an explicit admin dependency.
 - Secrets are loaded from environment variables.
 - CORS origins are explicitly configured.
+
+## Personal Note
+
+- Models → Database representation
+- Schemas → API input/output
+- Services → Business logic
+- Security → Hashing + JWT
+- Dependencies → Authentication
+- Router → Route organization
+- Main → Application assembly
