@@ -6,6 +6,7 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 
+# tells how python objects translate to database table "users"
 class UserRole(Base):
     __tablename__ = "users"
 
