@@ -6,9 +6,11 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
 
+# durning runtime TYPE_CHECKING is false so the import is skipped thus avoiding circular dependency
 if TYPE_CHECKING:
     from app.models.user import User
 
+# tells how python class task represents database table "tasks"
 class Task(Base):
     __tablename__="tasks"
 
