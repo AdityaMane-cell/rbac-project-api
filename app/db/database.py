@@ -12,6 +12,7 @@ connect_args = (
 engine = create_engine(settings.database_url, connect_args=connect_args)
 SessionLocal = sessionmaker(autocommit=False, autoFlush=False, bind = engine)
 
+# creating dependency
 def get_db():
     db = SessionLocal()
     try:
